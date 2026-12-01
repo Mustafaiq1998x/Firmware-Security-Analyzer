@@ -50,7 +50,7 @@ jobs:
           $hash = (Get-FileHash dist/FSA.exe -Algorithm SHA256).Hash.ToLowerInvariant()
           "$hash  FSA.exe" | Set-Content -Encoding ascii dist/SHA256SUMS.txt
           "SHA-256: $hash" >> $env:GITHUB_STEP_SUMMARY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: FSA-Windows-x64
           path: |
